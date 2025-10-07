@@ -1,0 +1,182 @@
+/* Global styles */
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #0e1821;
+    color: #f5f5f5;
+    line-height: 1.6;
+}
+a {
+    color: #80cbc4;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background-color: #0a1420;
+    border-bottom: 1px solid #1f3043;
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+.logo {
+    width: 48px;
+    height: 48px;
+    margin-right: 0.5rem;
+    border-radius: 6px;
+}
+.brand {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #ffffff;
+}
+.nav a {
+    margin-left: 1.25rem;
+    font-weight: 500;
+    color: #cfd8dc;
+}
+.nav a:hover {
+    color: #ffffff;
+}
+
+/* Hero section */
+.hero {
+    padding: 5rem 1.5rem;
+    text-align: center;
+    background: linear-gradient(135deg, #0d47a1, #00897b);
+    color: #ffffff;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #b0bec5;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #00bfa5;
+    color: #0e1821;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.btn:hover {
+    background-color: #008e76;
+    text-decoration: none;
+    color: #0e1821;
+}
+.btn.secondary {
+    background-color: #4dd0e1;
+    color: #0e1821;
+}
+.btn.secondary:hover {
+    background-color: #26c6da;
+}
+
+/* Services section */
+.services {
+    padding: 3rem 1.5rem;
+    background-color: #0f2539;
+    text-align: center;
+}
+.services h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+.service {
+    background-color: #081626;
+    padding: 2rem 1.5rem;
+    margin: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.service h3 {
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+.service:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* Icon wrapper for services */
+.icon-wrapper {
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #00bfa5;
+    color: #0e1821;
+    font-size: 2rem;
+}
+
+/* Ensure icons inherit the correct size */
+.icon-wrapper i {
+    font-size: 1.5rem;
+    line-height: 1;
+}
+.service p {
+    margin-bottom: 1.25rem;
+    color: #b0bec5;
+}
+
+/* About and Contact sections */
+.about, .contact {
+    padding: 3rem 1.5rem;
+    background-color: #0e1821;
+}
+.about h2, .contact h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+.about p, .contact p {
+    margin-bottom: 1rem;
+    color: #b0bec5;
+}
+
+/* Footer */
+.footer {
+    padding: 1rem;
+    text-align: center;
+    background-color: #0a1420;
+    color: #78909c;
+    font-size: 0.875rem;
+    border-top: 1px solid #1f3043;
+}
+
+@media (min-width: 768px) {
+    .services {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        text-align: left;
+    }
+    .service {
+        margin: 0;
+    }
+    .hero h1 {
+        font-size: 3rem;
+    }
+}
